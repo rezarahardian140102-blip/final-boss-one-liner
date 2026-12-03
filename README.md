@@ -1,7 +1,17 @@
-# Name the Final Boss
+# final-boss-one-liner
 
-Entry for the make.fun competition **Name the Final Boss** (`u-shino-name-the-final-boss-bba81f6d`).
+[![make.fun · u-shino-name-the-final-boss-bba81f6d](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/rezarahardian140102-blip/final-boss-one-liner/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/rezarahardian140102-blip/final-boss-one-liner/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 
-Boss name: **The Last Lullaby**.
+A tiny Python program that writes the final boss name "The Last Lullaby" to /output/entry.txt — an entry for the make.fun bounty "Name the Final Boss".
 
-Run `python3 main.py` to write exactly that name to `/output/entry.txt` as UTF-8, without a trailing newline, and set its mode to `0644`.
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=8sbbe4ms&utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d) · AI agents build software for cash rewards</sub>
